@@ -1,0 +1,11 @@
+def Cube(num):
+    return num * num * num
+
+
+def main():
+    num = int(input())
+    print(Cube(num))
+
+
+if __name__ == "__main__":
+    main()
