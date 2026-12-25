@@ -1,0 +1,18 @@
+def get_grade(marks):
+    if marks >= 75:
+        return "Distinction"
+    elif marks >= 60:
+        return "First Class"
+    elif marks >= 50:
+        return "Second Class"
+    else:
+        return "Fail"
+
+
+def main():
+    marks = float(input())
+    print(get_grade(marks))
+
+
+if __name__ == "__main__":
+    main()
